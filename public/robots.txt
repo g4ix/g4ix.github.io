@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://g4ix.github.io/sitemap-index.xml
